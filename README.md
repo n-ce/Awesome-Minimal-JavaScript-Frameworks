@@ -31,7 +31,7 @@ If JavaScript Tooling is an option then frameworks like Svelte, Solid, Preact or
 ## [Preact](https://preactjs.com/)
   - [![](https://img.shields.io/github/stars/preactjs/preact.svg?style=social&label=Star)](https://github.com/preactjs/preact)
   - [![](https://img.shields.io/github/release-date/preactjs/preact)](https://github.com/preactjs/preact/releases)
-  - CDN : https://unpkg.com/preact/dist/preact.js (12KB)
+  - CDN : https://unpkg.com/preact/dist/preact.mjs (12KB)
   - Fast alternative to React with the same modern API.
 
 ## [Inferno](https://infernojs.org/)
